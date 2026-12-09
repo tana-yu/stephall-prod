@@ -3337,6 +3337,10 @@ body.single-news section.content .note a {
     font-size: 18px;
   }
 }
+body.single-news section.content .wp-video {
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
 body.single-news .promotion-btn {
   display: flex;
   justify-content: flex-start;
